@@ -1,6 +1,6 @@
 # Azusa Player Mobile 私有云后端部署指南
 
-本文档提供了为 Azusa Player Mobile APP 部署私有云备份后端的两种方案：**Deno Deploy** 和 **Cloudflare Workers**。两种方案都实现了基于白名单的安全多用户模型。请根据您的偏好选择其中一种进行部署。
+本文档提供了为 [Azusa Player Mobile APP](https://github.com/lovegaoshi/azusa-player-mobile) 部署私有云备份后端的两种方案：**Deno Deploy** 和 **Cloudflare Workers**。两种方案都实现了基于白名单的安全多用户模型。请根据您的偏好选择其中一种进行部署。
 
 ## 核心功能
 
@@ -44,7 +44,7 @@ Cloudflare Workers 是一个功能强大、性能卓越的全球性 Serverless �
 
 ### 步骤 1：创建 Worker
 
-1.  登录 Cloudflare，在左侧菜单中选择 **Workers & Pages**。
+1.  登录 [Cloudflare](https://dash.cloudflare.com/)，在左侧菜单中选择 **Workers & Pages**。
 2.  点击 **Create application** -> **Create Worker**。
 3.  为您的 Worker 命名（例如 `apm-private-cloud`）并点击 **Deploy**。
 
